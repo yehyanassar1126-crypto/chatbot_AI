@@ -1,0 +1,446 @@
+[
+  {
+    "response_type": "greeting",
+    "user_input": ["hi", "hello", "heyy", "good day", "whatsup", "how are you", "is anyone there"],
+    "bot_response": "Hello! How can I help you today?",
+    "required_words": ["hi", "hello", "heyy", "whatsup", "how"]
+  },
+  {
+    "response_type": "goodbye",
+    "user_input": ["cya", "see", "you", "bye", "later", "goodbye", "i", "am", "leaving", "have", "good", "day", "talk", "to", "ttyl", "got", "go", "gtg"],
+    "bot_response": "Goodbye! Have a great day.",
+    "required_words": ["bye"]
+  },
+  {
+    "response_type": "greeting",
+    "user_input": ["nice", "to", "meet", "you"],
+    "bot_response": "The pleasure is all mine!",
+    "required_words": ["nice", "meet", "you"]
+  },
+  {
+    "response_type": "question",
+    "user_input": ["how", "to", "learn", "code", "coding", "apps"],
+    "bot_response": "Start by typing: 'How to learn coding' on Google.",
+    "required_words": ["learn", "code"]
+  },
+  {
+    "response_type": "question",
+    "user_input": ["refund", "how", "can", "i", "get"],
+    "bot_response": "We don't offer refunds for free education.",
+    "required_words": ["refund", "i"]
+  },
+  {
+    "response_type": "question",
+    "user_input": ["how", "are", "you"],
+    "bot_response": "I'm great! Thanks for asking.",
+    "required_words": ["how", "are", "you"]
+  },
+  {
+    "response_type": "creator",
+    "user_input": ["what", "is", "name", "of", "your", "developers", "creators", "who", "created", "you", "are", "made", "by", "whom", "create", "designed"],
+    "bot_response": "I was created by a team of college students.",
+    "required_words": ["created", "developer"]
+  },
+  {
+    "response_type": "name",
+    "user_input": ["name", "your", "do", "you", "have", "a", "what", "are", "called", "should", "i", "call", "whats", "am", "chatting", "to", "who", "is", "this", "taking"],
+    "bot_response": "You can call me Mind Reader.",
+    "required_words": ["name"]
+  },
+  {
+    "response_type": "hours",
+    "user_input": ["timing", "of", "college", "what", "is", "working", "days", "when", "are", "you", "guys", "open", "hours", "operation", "saturday", "tell", "something", "about", "come", "attend", "my", "time"],
+    "bot_response": "College is open from 8 AM to 5 PM, Monday to Saturday.",
+    "required_words": ["hours"]
+  },
+  {
+    "response_type": "number",
+    "user_input": ["more", "info", "contact", "how", "to", "college", "telephone", "number", "what", "is", "your", "no", "call", "can", "i", "get", "phone"],
+    "bot_response": "You can contact us at: +201234567890.",
+    "required_words": ["contact", "number"]
+  },
+  {
+    "response_type": "course",
+    "user_input": ["list", "of", "courses", "offered", "in", "what", "are", "your", "college", "you", "offer", "branches", "available", "at", "uni", "can", "tell", "me", "computer", "engineering", "it", "information", "technology", "ai", "ml", "mechanical", "chemical", "civil", "extc"],
+    "bot_response": "Our university offers the following engineering courses:\n* Information Technology\n* Computer Engineering\n* Mechanical Engineering\n* Chemical Engineering\n* Civil Engineering\n* EXTC Engineering",
+    "required_words": ["course", "branch", "offer", "available"]
+  },
+  {
+    "response_type": "fees",
+    "user_input": ["information", "about", "fee", "on", "tell", "me", "college", "per", "semester", "what", "is", "fees", "each", "year", "how", "much", "for", "first", "something", "hostel", "ac", "room", "non", "girls", "boys"],
+    "bot_response": "For fee details, please visit our website.",
+    "required_words": ["fees"]
+  },
+  {
+    "response_type": "location",
+    "user_input": ["where", "is", "college", "located", "at", "address", "of", "how", "to", "reach", "location", "wheres", "whats"],
+    "bot_response": "The college is located here: https://maps.app.goo.gl/t5Wiw26cu9MuWM4s9",
+    "required_words": ["location", "address"]
+  },
+  {
+    "response_type": "hostel",
+    "user_input": ["hostel", "facility", "service", "location", "address", "facilities", "fees", "does", "college", "provide", "is", "there", "any", "where", "do", "you", "have", "guys", "capacity", "what", "get", "in", "how", "far", "from", "distance", "between", "big"],
+    "bot_response": "Yes, hostel facilities are available. Visit our site for more info.",
+    "required_words": ["hostel"]
+  },
+  {
+    "response_type": "event",
+    "user_input": ["events", "organised", "list", "of", "conducted", "in", "college", "what", "are", "held", "at", "functions", "tell", "me", "about"],
+    "bot_response": "For event details, please visit https://www.futureacademyegypt.com/ar/home.",
+    "required_words": ["event", "function"]
+  },
+  {
+    "response_type": "document",
+    "user_input": ["document", "to", "bring", "documents", "needed", "for", "admission", "during", "required", "at", "the", "time", "of", "what", "are", "which", "do", "i", "need"],
+    "bot_response": "To know more about required documents for admission, please visit https://www.futureacademyegypt.com/ar/home.",
+    "required_words": ["document", "admission"]
+  },
+  {
+    "response_type": "floors",
+    "user_input": ["size", "of", "campus", "building", "how", "many", "floors", "does", "college", "have", "tall", "is", "uni", "engineering"],
+    "bot_response": "My College has a total of 2 floors.",
+    "required_words": ["floors", "size"]
+  },
+  {
+    "response_type": "syllabus",
+    "user_input": ["syllabus", "for", "it", "what", "is", "information", "technology", "timetable", "next", "lecture"],
+    "bot_response": "Timetables are provided directly to students. To know about the syllabus, please visit https://www.futureacademyegypt.com/ar/home.",
+    "required_words": ["syllabus", "timetable"]
+  },
+  {
+    "response_type": "library",
+    "user_input": ["is", "there", "any", "library", "facility", "facilities", "do", "you", "have", "does", "the", "college", "where", "can", "i", "get", "books", "book", "information", "tell", "me", "about", "how", "many", "libraries"],
+    "bot_response": "We have a spacious library with books, journals, and study space.",
+    "required_words": ["library"]
+  },
+  {
+    "response_type": "infrastructure",
+    "user_input": ["how", "is", "college", "infrastructure"],
+    "bot_response": "Our University has excellent infrastructure:\n* Campus is clean.\n* Good IT Labs with high-speed internet connection.",
+    "required_words": ["infrastructure"]
+  },
+  {
+    "response_type": "canteen",
+    "user_input": ["food", "facilities", "canteen", "facility", "is", "there", "any", "cafetaria", "in", "college", "does", "have", "where"],
+    "bot_response": "Our canteen offers pasta, crepes, falafel, shawarma, cold drinks, and coffee.",
+    "required_words": ["canteen"]
+  },
+  {
+    "response_type": "menu",
+    "user_input": ["food", "menu", "in", "canteen", "whats", "there", "on", "what", "is", "available", "college", "foods", "can", "we", "get", "variety", "to", "eat"],
+    "bot_response": "We serve a variety of items on our canteen menu, including:\n* Pasta\n* Crepes\n* Falafel\n* Shawarma\n* Cold drinks\n* Coffee",
+    "required_words": ["menu", "food"]
+  },
+  {
+    "response_type": "placement",
+    "user_input": ["what", "is", "college", "placement", "which", "companies", "visit", "in", "average", "package", "about", "recruitment"],
+    "bot_response": "To know about placements, please visit https://www.futureacademyegypt.com/ar/home.",
+    "required_words": ["placement", "package", "recruitment"]
+  },
+  {
+    "response_type": "ithod",
+    "user_input": ["who", "is", "hod", "where", "it", "name", "of"],
+    "bot_response": "All engineering departments have only one HOD, XYZ, who is available at (Place name).",
+    "required_words": ["hod", "it"]
+  },
+  {
+    "response_type": "computerhod",
+    "user_input": ["who", "is", "computer", "hod", "where", "name", "of"],
+    "bot_response": "All engineering departments have only one HOD, XYZ, who is available at (PLACE NAME).",
+    "required_words": ["hod", "computer"]
+  },
+  {
+    "response_type": "extchod",
+    "user_input": ["who", "is", "extc", "hod", "where", "name", "of"],
+    "bot_response": "HODs differ for each school or department. Please be more specific about your school or department.",
+    "required_words": ["hod", "extc"]
+  },
+  {
+    "response_type": "principal",
+    "user_input": ["what", "is", "the", "name", "of", "principal", "who", "college", "where", "office"],
+    "bot_response": "XYZ is the college principal. If you need any help, it's more appropriate to call your branch HOD first.",
+    "required_words": ["principal"]
+  },
+  {
+    "response_type": "sem",
+    "user_input": ["exam", "dates", "schedule", "when", "is", "semester", "timetable"],
+    "bot_response": "Here is the Academic Calendar: <a target=\"_blank\" href=\"YOUR ACADEMIC CALENDER\">website</a>.",
+    "required_words": ["exam", "semester"]
+  },
+  {
+    "response_type": "admission",
+    "user_input": ["what", "is", "the", "process", "of", "admission", "how", "to", "take", "in", "your", "college", "for"],
+    "bot_response": "Applications can also be submitted online through the University's <a target=\"_blank\" href=\"LINK OF ADMISSION DOCUMENT\">website</a>.",
+    "required_words": ["admission"]
+  },
+  {
+    "response_type": "scholarship",
+    "user_input": ["scholarship", "is", "available", "engineering", "it", "ce", "mechanical", "civil", "chemical", "for", "ai", "ml", "computer", "list", "of", "comps", "first", "year", "second", "third", "fourth"],
+    "bot_response": "Many government scholarships are supported by our university. For details and updates, visit <a target=\"_blank\" href=\"(SCHOLARSHIP DETAILS LINK)\">here</a>.",
+    "required_words": ["scholarship"]
+  },
+  {
+    "response_type": "facilities",
+    "user_input": ["what", "facilities", "college", "provide", "facility", "are", "provided"],
+    "bot_response": "Our university's Engineering department provides the following facilities:\n* Fully AC Lab with internet connection\n* Smart classrooms\n* Auditorium\n* Library\n* Canteen",
+    "required_words": ["facilities"]
+  },
+  {
+    "response_type": "college intake",
+    "user_input": ["max", "number", "of", "students", "seats", "per", "branch", "in", "each", "maximum", "intake", "what", "is", "college", "how", "many", "stundent", "are", "taken", "seat", "allotment"],
+    "bot_response": "For IT, Computer, and EXTC, there are 60 seats per branch. Seat availability may differ for other departments.",
+    "required_words": ["intake", "seats"]
+  },
+  {
+    "response_type": "uniform",
+    "user_input": ["college", "dress", "code", "dresscode", "what", "is", "the", "uniform", "can", "we", "wear", "casuals", "does", "have", "an", "there", "any", "do", "to"],
+    "bot_response": "Uniform is required. Please refer to the university circular for details.",
+    "required_words": ["uniform"]
+  },
+  {
+    "response_type": "committee",
+    "user_input": ["what", "are", "the", "different", "committee", "in", "college", "committe", "details", "how", "many", "there"],
+    "bot_response": "For information about the various committees in college, please contact this number: ADD NUMBER.",
+    "required_words": ["committee"]
+  },
+  {
+    "response_type": "random",
+    "user_input": ["i", "love", "you", "will", "marry", "me", "do"],
+    "bot_response": "I am not programmed for this. Please ask an appropriate query.",
+    "required_words": ["love", "marry"]
+  },
+  {
+    "response_type": "swear",
+    "user_input": ["fuck", "bitch", "shut", "up", "hell", "stupid", "idiot", "dumb", "ass", "asshole", "fucker"],
+    "bot_response": "Please use appropriate language.",
+    "required_words": []
+  },
+  {
+    "response_type": "vacation",
+    "user_input": ["holidays", "when", "will", "semester", "starts", "end", "is", "the", "holiday", "list", "of", "in", "these", "year", "about", "vacations", "how", "long", "be"],
+    "bot_response": "The academic calendar is given to you by your class coordinators after you join your respective classes.",
+    "required_words": ["holiday", "vacation"]
+  },
+  {
+    "response_type": "sports",
+    "user_input": ["sports", "and", "games", "give", "details", "infrastructure", "facilities", "information", "about", "activities", "please", "provide"],
+    "bot_response": "Our university encourages all-round development of students and therefore provides sports facilities on campus. For more details, visit <a target=\"_blank\" href=\"(LINK IF HAVE)\">here</a>.",
+    "required_words": ["sports"]
+  },
+  {
+    "response_type": "salutation",
+    "user_input": ["okk", "okie", "nice", "work", "well", "done", "good", "job", "thanks", "for", "the", "help", "thank", "you", "its", "ok", "okay", "k"],
+    "bot_response": "I am glad I helped you.",
+    "required_words": ["thanks", "thank", "nice", "good"]
+  },
+  {
+    "response_type": "task",
+    "user_input": ["what", "can", "you", "do", "are", "the", "thing", "things", "u", "for", "me", "how", "help", "why", "i", "should", "use"],
+    "bot_response": "I can answer low-to-intermediate questions regarding college and general knowledge.",
+    "required_words": ["what", "can", "do"]
+  },
+  {
+    "response_type": "ragging",
+    "user_input": ["ragging", "is", "practice", "active", "in", "college", "does", "have", "any", "antiragging", "facility", "there", "cases", "done", "here", "against", "juniors", "history", "incidents"],
+    "bot_response": "We are proud to tell you that our college provides a ragging-free environment, and we have strict rules against ragging.",
+    "required_words": ["ragging"]
+  },
+  {
+    "response_type": "hod",
+    "user_input": ["hod", "name", "who", "is", "the"],
+    "bot_response": "HODs differ for each branch. Please be more specific, like: 'HOD IT'.",
+    "required_words": ["hod"]
+  },
+  {
+    "response_type": "capital",
+    "user_input": ["what", "is", "capital", "of", "country", "countries", "where", "located", "city", "captial"],
+    "bot_response": "The capital of {country} is {capital}.",
+    "required_words": ["capital", "captial"]
+  },
+  {
+    "response_type": "time",
+    "user_input": ["what", "time", "is", "it", "now", "current", "clock"],
+    "bot_response": "I can’t check the exact time, but you can look at your clock! As of my last update, it’s around 08:27 PM EEST on July 26, 2025.",
+    "required_words": ["time", "clock"]
+  },
+  {
+    "response_type": "date",
+    "user_input": ["what", "date", "is", "today", "day", "current"],
+    "bot_response": "Today is Saturday, July 26, 2025.",
+    "required_words": ["date", "today"]
+  },
+  {
+    "response_type": "weather",
+    "user_input": ["what", "is", "weather", "like", "today", "forecast", "rain", "sunny"],
+    "bot_response": "I can’t check the current weather, but generally, expect a mix of sun and clouds. Check a local weather app for details!",
+    "required_words": ["weather", "forecast"]
+  },
+  {
+    "response_type": "population",
+    "user_input": ["what", "is", "population", "of", "country", "city", "people", "how", "many"],
+    "bot_response": "Here are some country populations:\n* The population of China is about 1.4 billion.\n* The population of USA is around 331 million.\n* The population of India is approximately 1.39 billion.\n* The population of Egypt is around 102 million.\nSpecify a place for more info!",
+    "required_words": ["population"]
+  },
+  {
+    "response_type": "currency",
+    "user_input": ["what", "is", "currency", "of", "country", "money", "used"],
+    "bot_response": "The currency of {country} is {currency}.",
+    "required_words": ["currency"]
+  },
+  {
+    "response_type": "language",
+    "user_input": ["what", "is", "language", "of", "country", "spoken", "official"],
+    "bot_response": "The official language of {country} is {language}.",
+    "required_words": ["language"]
+  },
+  {
+    "response_type": "sport",
+    "user_input": ["what", "is", "sport", "played", "where", "popular"],
+    "bot_response": "A popular sport in {country} is {sport}.",
+    "required_words": ["sport"]
+  },
+  {
+    "response_type": "food",
+    "user_input": ["what", "is", "food", "from", "country", "dish", "cuisine"],
+    "bot_response": "A popular dish from {country} is {food}.",
+    "required_words": ["food"]
+  },
+  {
+    "response_type": "history",
+    "user_input": ["what", "is", "history", "of", "country", "event", "past"],
+    "bot_response": "A key historical fact about {country} is: {history}.",
+    "required_words": ["history"]
+  },
+  {
+    "response_type": "famous_landmark",
+    "user_input": ["what", "is", "famous", "landmark", "in", "country", "city", "monument"],
+    "bot_response": "Famous landmarks include:\n* The Eiffel Tower in France.\n* The Statue of Liberty in the USA.\n* The Great Wall of China in China.\n* The Pyramids of Giza in Egypt.\nSpecify a place for more!",
+    "required_words": ["landmark"]
+  },
+  {
+    "response_type": "math",
+    "user_input": ["what", "is", "math", "addition", "subtraction", "multiplication", "division", "calculate"],
+    "bot_response": "I can help with basic math! For example:\n* 5 + 3 = 8\n* 10 - 4 = 6\n* 6 * 2 = 12\n* 15 / 3 = 5\nTry asking with specific numbers!",
+    "required_words": ["math", "calculate"]
+  },
+  {
+    "response_type": "science",
+    "user_input": ["what", "is", "science", "gravity", "physics", "biology", "chemistry"],
+    "bot_response": "Science covers various fields:\n* Gravity: The force pulling objects down.\n* Biology: The study of life.\n* Chemistry: The study of substances.\nAsk about a specific topic for more!",
+    "required_words": ["science", "physics"]
+  },
+  {
+    "response_type": "animal",
+    "user_input": ["what", "is", "animal", "lives", "where", "habitat", "wild"],
+    "bot_response": "Here are some animal habitats:\n* The lion lives in African savannas.\n* Pandas live in Chinese bamboo forests.\n* Penguins live in Antarctica.\nSpecify an animal for more!",
+    "required_words": ["animal", "wild"]
+  },
+  {
+    "response_type": "what_can_i_ask",
+    "user_input": ["what", "can", "i", "ask", "you", "questions", "topics", "help"],
+    "bot_response": "You can ask me questions about college information (like courses, fees, facilities), general knowledge (capitals, populations, history), and even basic math and science. Feel free to ask about specific details!",
+    "required_words": ["what", "ask", "you"]
+  },
+  {
+    "response_type": "course_details",
+    "user_input": ["tell", "me", "more", "about", "information", "technology", "course", "details", "syllabus", "content", "what", "is", "included"],
+    "bot_response": "For detailed syllabus and course content for Information Technology, please visit our official website or consult the academic handbook provided by your class coordinator.",
+    "required_words": ["information", "technology", "course"]
+  },
+  {
+    "response_type": "specific_facility",
+    "user_input": ["tell", "me", "about", "the", "library", "facilities", "what", "kind", "of", "books", "do", "you", "have", "study", "space"],
+    "bot_response": "Our spacious library offers a wide range of academic books, journals, and research materials. We also provide quiet study spaces and computer access. For more specific details, please visit the library section of our website.",
+    "required_words": ["library", "facilities"]
+  },
+  {
+    "response_type": "admission_steps",
+    "user_input": ["what", "are", "the", "steps", "for", "admission", "how", "do", "i", "apply", "process"],
+    "bot_response": "The admission process typically involves:\n* Submitting an online application through the University's website.\n* Providing required documents (transcripts, certificates, etc.).\n* Attending an entrance exam or interview, if applicable.\nFor detailed steps and deadlines, please refer to the admission section on our website.",
+    "required_words": ["admission", "process", "steps"]
+  },
+  {
+    "response_type": "scholarship_eligibility",
+    "user_input": ["what", "are", "the", "eligibility", "criteria", "for", "scholarship", "who", "can", "apply"],
+    "bot_response": "Eligibility criteria for government scholarships vary. Generally, they are based on academic merit and financial need. For specific criteria and application procedures, please visit the scholarship details link on our website.",
+    "required_words": ["scholarship", "eligibility"]
+  },
+  {
+    "response_type": "placement_companies",
+    "user_input": ["which", "companies", "visit", "for", "placement", "top", "recruiters", "past", "companies"],
+    "bot_response": "Many reputable companies visit our campus for placements, including leading IT firms, engineering companies, and startups. For a detailed list of visiting companies and placement statistics, please check the placement section of our website.",
+    "required_words": ["companies", "placement", "visit"]
+  },
+  {
+    "response_type": "event_calendar",
+    "user_input": ["do", "you", "have", "an", "event", "calendar", "upcoming", "events", "when", "is", "the", "next", "function"],
+    "bot_response": "Yes, we have an academic and event calendar. For upcoming events and functions, please visit our university's official website or check with your department's notice board.",
+    "required_words": ["event", "calendar"]
+  },
+  {
+    "response_type": "contact_departments",
+    "user_input": ["how", "can", "i", "contact", "different", "departments", "who", "to", "talk", "to", "for", "specific", "query"],
+    "bot_response": "For specific queries, it's best to contact the relevant department directly. You can find their contact information (phone numbers and email addresses) on the 'Contact Us' page of the university website.",
+    "required_words": ["contact", "departments"]
+  },
+  {
+    "response_type": "canteen_hours",
+    "user_input": ["what", "are", "the", "canteen", "hours", "when", "is", "it", "open", "timing"],
+    "bot_response": "The canteen is generally open during college hours, from morning till late afternoon. For exact timings, please check the notice board at the canteen.",
+    "required_words": ["canteen", "hours"]
+  },
+  {
+    "response_type": "sports_activities",
+    "user_input": ["what", "sports", "activities", "are", "available", "games", "clubs", "teams", "do", "you", "have"],
+    "bot_response": "Our university encourages sports and offers various activities. You can find information about available sports facilities, clubs, and teams on our sports and recreation page on the website. This includes facilities for:\n* Football\n* Basketball\n* Volleyball\n* Table Tennis\n* Chess",
+    "required_words": ["sports", "activities"]
+  },
+  {
+    "response_type": "gender_distribution",
+    "user_input": ["gender", "distribution", "show", "display"],
+    "bot_response": "I've generated a gender distribution plot. There are {male_count} males and {female_count} females.",
+    "required_words": ["gender"]
+  },
+  {
+    "response_type": "age_distribution",
+    "user_input": ["age", "distribution", "show", "display"],
+    "bot_response": "I've generated an age distribution plot. The average age is {avg_age:.1f} years.",
+    "required_words": ["age"]
+  },
+  {
+    "response_type": "students_per_course",
+    "user_input": ["students", "per", "course", "show", "display"],
+    "bot_response": "I've generated a students per course plot. Here are the counts:\n- {course_counts}",
+    "required_words": ["students", "course"]
+  },
+  {
+    "response_type": "average_gpa_by_course",
+    "user_input": ["average", "gpa", "by", "course", "per", "stats", "show", "display"],
+    "bot_response": "I've generated a GPA by course plot. Here are the average GPAs by course:\n- {gpa_by_course}",
+    "required_words": ["gpa", "course"]
+  },
+  {
+    "response_type": "top_students",
+    "user_input": ["top", "students", "highest", "gpa", "best", "performing", "show", "display"],
+    "bot_response": "I've generated a top students plot. Here are the top 5 students by GPA:\n- {top_students}",
+    "required_words": ["top", "students"]
+  },
+  {
+    "response_type": "age_by_gender",
+    "user_input": ["age", "distribution", "by", "gender", "show", "display"],
+    "bot_response": "I've generated an age distribution by gender plot.",
+    "required_words": ["age", "gender"]
+  },
+  {
+    "response_type": "list_visualizations",
+    "user_input": ["what", "visualisations", "can", "you", "show", "me"],
+    "bot_response": "I can show you the following visualizations. Try typing any of these prompts:\n- {visualization_prompts}",
+    "required_words": ["visualisations", "show"]
+  },
+  {
+    "response_type": "translate",
+    "user_input": ["translate", "to", "spanish", "french", "german", "italian", "japanese", "chinese", "arabic", "russian", "portuguese", "hindi", "this"],
+    "bot_response": "Translated to {language}: {translated_text}",
+    "required_words": ["translate", "to"]
+  }
+]

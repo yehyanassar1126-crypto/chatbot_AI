@@ -1,0 +1,51 @@
+ID,Name,Course,Age,Gender,GPA
+1001,Sara Tarek,Machine Learning,20,Male,3.78
+1002,Ali Nabil,Software Eng.,19,Female,3.74
+1003,Ahmed Khaled,Networks,18,Male,3.69
+1004,Hassan Ibrahim,Databases,20,Male,3.47
+1005,Mohamed Ali,Data Science,19,Male,2.06
+1006,Ali Tarek,Software Eng.,19,Male,2.46
+1007,Ahmed Khaled,Cybersecurity,22,Female,2.31
+1008,Ahmed Hassan,Databases,18,Female,2.46
+1009,Mohamed Ali,AI,24,Female,3.99
+1010,Yasmine Youssef,Machine Learning,18,Female,3.93
+1011,Laila Farid,Networks,20,Male,3.8
+1012,Ali Nabil,Databases,18,Female,2.48
+1013,Omar Ali,Cybersecurity,18,Female,3.05
+1014,Mona Mostafa,Networks,23,Male,3.07
+1015,Ali Youssef,Machine Learning,24,Female,3.83
+1016,Nada Ibrahim,Cybersecurity,20,Male,3.3
+1017,Mona Farid,Networks,18,Male,2.78
+1018,Mona Ibrahim,Software Eng.,18,Male,2.74
+1019,Hassan Farid,Machine Learning,19,Male,3.1
+1020,Nada Hassan,Machine Learning,24,Male,3.77
+1021,Ahmed Ali,Machine Learning,23,Female,3.96
+1022,Nada Farid,Networks,18,Male,2.81
+1023,Yasmine Samir,Networks,18,Male,3.48
+1024,Hassan Samir,Databases,23,Male,2.79
+1025,Mohamed Tarek,Networks,18,Female,2.65
+1026,Nada Mostafa,Data Science,18,Male,3.35
+1027,Omar Youssef,Databases,24,Female,2.36
+1028,Mona Farid,Cybersecurity,23,Female,2.52
+1029,Sara Tarek,Networks,23,Female,3.02
+1030,Nada Khaled,Software Eng.,19,Female,2.25
+1031,Mona Ibrahim,Software Eng.,19,Male,3.86
+1032,Yasmine Tarek,Machine Learning,18,Female,3.52
+1033,Sara Youssef,AI,20,Male,3.93
+1034,Mohamed Youssef,Databases,19,Male,3.79
+1035,Yasmine Tarek,Machine Learning,21,Male,3.17
+1036,Yasmine Nabil,Databases,23,Male,2.9
+1037,Mona Farid,Software Eng.,24,Male,3.63
+1038,Omar Khaled,Databases,19,Female,3.55
+1039,Ali Youssef,Software Eng.,20,Male,2.45
+1040,Hassan Tarek,Networks,24,Male,3.32
+1041,Yasmine Farid,Cybersecurity,19,Female,2.5
+1042,Mona Nabil,Cybersecurity,23,Female,2.6
+1043,Laila Tarek,Software Eng.,18,Female,2.57
+1044,Ali Samir,AI,21,Female,3.83
+1045,Mona Mostafa,Software Eng.,22,Male,3.51
+1046,Laila Hassan,Networks,18,Female,3.43
+1047,Yasmine Mostafa,Databases,19,Male,2.87
+1048,Sara Samir,Software Eng.,18,Male,3.89
+1049,Mohamed Tarek,Cybersecurity,23,Male,2.68
+1050,Yasmine Youssef,Data Science,21,Female,3.83
